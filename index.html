@@ -132,7 +132,11 @@ main>*{opacity:0;transform:translate3d(0,16px,0);transition:opacity .7s var(--ea
 footer{padding:56px 20px 88px;text-align:center;color:var(--soft);text-wrap:balance}
 footer p{margin:0 0 6px}
 footer .sig{font:italic 500 26px/1.3 var(--serif);color:var(--brown);margin-top:10px}
-footer .bless{font:italic 500 23.4px/1.3 var(--serif);color:var(--brown);margin-top:10px}
+.blessing{width:min(100%,400px);margin:36px auto 0;container-type:inline-size}
+.blessing img{display:block;width:100%;height:auto}
+footer .blessing .bless{margin:-68px 0 0;margin:-19.5cqw 0 0;font:600 116px/1 var(--body);font-size:33cqw;letter-spacing:-.01em;color:#c4707e;
+  background:linear-gradient(180deg,#d98b98 25%,#b65f6e 80%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+footer .blessing .sig{width:68%;margin:0 auto;padding-top:12px;border-top:2px solid #c9a05a;font-size:26px;font-size:8.2cqw;line-height:1.3;white-space:nowrap}
 .back{margin-top:28px;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:0;background:none;cursor:pointer;
   font:600 13px/1 var(--body);letter-spacing:.04em;color:var(--soft);opacity:.75;transition:opacity .25s}
 .back:hover{opacity:1}.back:focus-visible{outline:2px solid var(--rose);outline-offset:2px;border-radius:6px}
@@ -156,8 +160,11 @@ footer .bless{font:italic 500 23.4px/1.3 var(--serif);color:var(--brown);margin-
 <footer>
   <p>Your gracious presence and blessings will be our greatest joy</p>
   <p>RSVP: 01712271958</p>
-  <p class="bless">Bless</p>
-  <p class="sig">Tarnima &amp; Wafian</p>
+  <div class="blessing">
+    <img src="bless-flowers.webp" width="838" height="392" alt="">
+    <p class="bless">bless</p>
+    <p class="sig">Tarnima &amp; Wafian</p>
+  </div>
   <button class="back" id="backBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Back to the envelope</button>
 </footer>
 </main>
